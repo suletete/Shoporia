@@ -1,62 +1,69 @@
 
+# 🛍️ Shoporia
 
-# Shoporia
+##  Description
+**Shoporia** is an ecommerce store built with the **MERN stack** that integrates third-party APIs.  
+The application supports three main flows:
 
-## Description
+1. **Buyers** – Browse categories, products, and brands.  
+2. **Sellers/Merchants** – Manage their own brand components.  
+3. **Admins** – Manage and control the entire store.  
 
-An ecommerce store built with the MERN stack that utilizes third-party APIs. This ecommerce store supports three main flows:
+---
 
-1. **Buyers** – Browse the store categories, products, and brands.
-2. **Sellers/Merchants** – Manage their own brand components.
-3. **Admins** – Manage and control the entire store.
+##  Features
+- **Node.js** for the backend runtime.  
+- **Express** middleware for handling requests and routes.  
+- **Mongoose** schemas to model application data.  
+- **React** for UI components.  
+- **Redux** to manage application state.  
+- **Redux Thunk** for asynchronous actions.  
 
-### Features
+---
 
-* **Node.js** for the backend environment.
-* **Express** middleware to handle requests and routes.
-* **Mongoose** schemas to model application data.
-* **React** for UI components.
-* **Redux** to manage application state.
-* **Redux Thunk** middleware for asynchronous Redux actions.
-
-## Docker Guide
-
+##  Docker Guide
 To run this project locally using Docker Compose:
 
-1. Clone the repository:
+1. Clone the repository:  
+   ```bash
+   git clone https://github.com/suletete/Shoporia
 
-```bash
-git clone https://github.com/suletete/Shoporia
-```
 
-2. Edit the `dockercompose.yml` file and update the values for `MONGO_URI` and `JWT_SECRET`.
-3. Start Docker Compose:
+2. Edit the `docker-compose.yml` file and update the values for:
 
-```bash
-docker-compose build
-docker-compose up
-```
+    * `MONGO_URI`
+    * `JWT_SECRET`
 
-## Database Seed
+3. Build and start Docker Compose:
 
-* The seed command creates an admin user in the database.
+   ```bash
+   docker-compose build
+   docker-compose up
+   ```
+
+---
+
+##  Database Seed
+
+* The seed command creates an **admin user** in the database.
 * Email and password are passed as arguments:
 
-```bash
-npm run seed:db [email@example.com] [password]
-```
+  ```bash
+  npm run seed:db [email@example.com] [password]
+  ```
+* See `server/utils/seed.js` for details.
 
-* For more details, see `server/utils/seed.js`.
+---
 
-## Install
+## ⚙ Installation
 
-In the project root, run:
+From the project root, run:
 
 ```bash
 npm install
 ```
 
-This will install dependencies in both `client` and `server`.
+This installs dependencies for both `client` and `server`.
 
 Or manually:
 
@@ -66,33 +73,44 @@ cd project
 npm install
 ```
 
-## ENV Setup
+---
 
-Create `.env` files for both client and server. See:
+##  ENV Setup
+
+Create `.env` files for both **client** and **server**.
+
+Examples:
 
 * `client/.env.example`
 * `server/.env.example`
 
-## Start Development
+---
+
+##  Start Development
 
 ```bash
 npm run dev
 ```
 
-## Languages & Tools
+---
+
+##  Languages & Tools
 
 * [Node.js](https://nodejs.org/en/)
 * [Express](https://expressjs.com/)
 * [Mongoose](https://mongoosejs.com/)
 * [React](https://reactjs.org/)
+* [Redux](https://redux.js.org/)
 * [Webpack](https://webpack.js.org/)
 
-### Code Formatter
+---
+
+##  Code Formatter Setup
 
 1. Add a `.vscode` directory.
-2. Create a `settings.json` file inside `.vscode`.
+2. Inside it, create a `settings.json` file.
 3. Install **Prettier – Code Formatter** in VSCode.
-4. Add:
+4. Add the following:
 
 ```json
 {
@@ -105,6 +123,31 @@ npm run dev
 }
 ```
 
+---
 
-# **Made by Suleiman Abdulkadir**
+#  **All development was done by Suleiman Abdulkadir**
+
+---
+
+##  Project Team - Shoporia
+
+Below are the team members and their respective roles:
+
+| Name                          | Registration Number | Role                                  |
+| ----------------------------- | ------------------- | ------------------------------------- |
+| Suleiman Abdulkadir           | CST/20/SWE/00482    | Project Manager / Fullstack Developer |
+| Ahmad Muhammad Yusuf          | CST/20/SWE/00484    | Project Sponsor                       |
+| Usman Dayyabu Usman           | CST/21/SWE/00652    | UI/UX Designer                        |
+| Suleiman Mukhtar              | CST/20/SWE/00509    | Frontend Developer                    |
+| Tukur Umar Garba              | CST/20/SWE/00494    | Frontend Developer                    |
+| Abdullahi Assanoosy Zakariyya | CST/21/SWE/00654    | Backend Developer                     |
+| Almustapha Amiru              | CST/21/SWE/00664    | Backend Developer                     |
+| Yazid Yahaya                  | CST/21/SWE/00682    | QA Tester                             |
+| Samaila Aliyu                 | CST/22/SWE/00922    | QA Tester                             |
+| Muhammad Sani                 | CST/22/SWE/00930    | Business Analyst                      |
+| Ismail Tasiu                  | CST/22/SWE/00932    | DevOps Engineer                       |
+| Maryam Muhammad Bello         | CST/20/SWE/00502    | Database Administrator                |
+
+---
+
 
